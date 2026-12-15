@@ -1,6 +1,6 @@
 ﻿import { useEffect, useRef, useState, useCallback } from "react";
 import { Routes, Route, Link, useNavigate, useLocation, useParams } from "react-router-dom";
-import { ArrowRight, BookOpen, Globe, Heart, Instagram, Lightbulb, Linkedin, Mail, MessageCircleHeart, Users, Calendar, Tag, ChevronRight, X, Menu, ArrowLeft } from "lucide-react";
+import { ArrowRight, BookOpen, Download, Globe, Heart, Instagram, Lightbulb, Linkedin, Mail, MessageCircleHeart, Users, Calendar, Tag, ChevronRight, X, Menu, ArrowLeft } from "lucide-react";
 import NvcKartlari from "./NvcKartlari.jsx";
 
 const BUBBLES = [
@@ -137,6 +137,102 @@ function FloatingBubbles() {
 // Yeni yazı eklemek için bu diziye yeni bir obje ekle.
 // ──────────────────────────────────────────────────────────────────
 const BLOG_POSTS = [{
+  "id": "ihtiyaclardan-anlasmaya-siddetsiz-iletisim",
+  "title": "İhtiyaçlardan Anlaşmaya: Şiddetsiz İletişim'le Yaşamı Birlikte Tasarlamak",
+  "date": "15 Aralık 2026",
+  "author": "Zeynep Zümbül Yılmaz",
+  "image": "/blog/siddetsiz-iletisim-kapak.png",
+  "imageAlt": "Pastel zeminde saydam bir küre ve mavi kıvrımlardan oluşan soyut görsel",
+  "excerpt": "İhtiyaç kartlarıyla birbirimizi duymak ve birlikte yaşamak için kendi topluluk anlaşmamızı oluşturmak üzerine.",
+  "description": "İhtiyaç kartlarıyla birbirimizi duymak ve birlikte yaşamak için kendi topluluk anlaşmamızı oluşturmak üzerine.",
+  "sections": [
+    {
+      "type": "p",
+      "text": "Birlikte yaşamak, üretmek veya bir topluluğun parçası olmak… Bütün bunların içinde benim için en önemli konulardan biri, kendimizi güvende ve ait hissedebileceğimiz alanlar yaratabilmek. Şiddetsiz İletişim, bu alanları kurarken en çok başvurduğum araçlardan biri. Çünkü bana göre birlikte yaşamanın yolu, önce birbirimizi gerçekten duymaktan geçiyor."
+    },
+    {
+      "type": "p",
+      "text": "Bu yaklaşımı topluluk çalışmalarında kullanmayı çok seviyorum. Bir işe başlarken, bir inziva kampında, birlikte zaman geçireceğimiz bir buluşmada ya da en basitinden aynı evi paylaşmaya niyetlendiğim ev arkadaşımla… Her seferinde kendimize bir alan açıyoruz. İhtiyaç kartlarımızı serebileceğimiz bu alan bazen bir toplantı masası, bazen doğada çimenlerin üzeri, bazen de evin salonunda bir halı oluyor. Mekân değişiyor ama aradığımız şey aynı: Birbirimizin ihtiyaçlarını duyabileceğimiz ortak bir zemin oluşturmak."
+    },
+    {
+      "type": "image",
+      "src": "/blog/topluluk-anlasmasi.gif",
+      "alt": "Bir buluşmada zemine daire şeklinde dizilmiş ihtiyaç kartları ve etraflarındaki katılımcılar"
+    },
+    {
+      "type": "h2",
+      "text": "Önce ihtiyaçlarımızı duyuyoruz"
+    },
+    {
+      "type": "p",
+      "text": "Çalışmaya ihtiyaç kartlarıyla başlıyoruz. Önümüze kartları yayıyor ve kendimize tek bir soru soruyoruz:"
+    },
+    {
+      "type": "quote",
+      "text": "Birlikte yaşayabilmemiz için benim olmazsa olmaz ihtiyaçlarım neler?"
+    },
+    {
+      "type": "p",
+      "text": "Herkes önce kendi ihtiyaçlarıyla bağlantı kuruyor. Kartlar arasından kendisi için anlamlı olan beş ihtiyacı seçiyor. Biraz üzerinde düşünüyor, bu ihtiyaçların kendisi için ne ifade ettiğini keşfediyor. Ardından bu beş ihtiyaç arasından en temel bulduğu üç tanesini belirliyor. Böylece herkesin elinde, birlikte yaşayabilmek için vazgeçilmez gördüğü üç ihtiyaç oluyor."
+    },
+    {
+      "type": "p",
+      "text": "Sonra paylaşım başlıyor. Herkes seçtiği üç ihtiyacı diğerleriyle paylaşıyor. Burada benim en sevdiğim kısım, aynı ihtiyacın herkes için ne kadar farklı anlamlar taşıyabildiğini görmek."
+    },
+    {
+      "type": "p",
+      "text": "Örneğin saygı birimiz için büyüklerin yanında sigara içmemek anlamına gelirken, bir başkası için konuşurken söz kesmemek olabilir. Barınma ihtiyacı birimiz için küçük, tek odalı bir evle karşılanabilirken, bir başkası için geniş, altı odalı bir villa anlamına gelebilir. Aynı kelimeleri kullanıyor olsak da her birimizin onlara yüklediği anlam ve bu ihtiyaçları karşılama biçimimiz farklı olabilir."
+    },
+    {
+      "type": "p",
+      "text": "İşte bu yüzden her ihtiyacın üzerinde tek tek duruyoruz. Herkesin o ihtiyaçla ne kastettiğini, günlük yaşamda nasıl karşılık bulduğunu konuşuyoruz. Birbirimizi dinliyor ve ortak bir anlayış geliştirmeye çalışıyoruz."
+    },
+    {
+      "type": "h2",
+      "text": "İhtiyaçlarımızdan ortak anlaşmamıza"
+    },
+    {
+      "type": "p",
+      "text": "Bu konuşmaların sonunda artık elimizde yalnızca bireysel ihtiyaçlarımız yok. Birbirimizi daha yakından tanıdığımız, farklılıklarımızı duyduğumuz ve ortaklaşabildiğimiz bir zemin var. Şimdi sıra bu ihtiyaçları kendi dilimizle ifade etmeye geliyor."
+    },
+    {
+      "type": "quote",
+      "text": "Birlikte yaşamımızda güveni, özgürlüğü, özeni, açıklığı veya seçtiğimiz diğer ihtiyaçları nasıl yaşatmak istiyoruz?"
+    },
+    {
+      "type": "p",
+      "text": "Bu sorunun yanıtlarını birlikte düşünerek kendi topluluk anlaşmamızı yazıyoruz. Böylece ortaya dışarıdan alınmış kurallar listesi yerine, hepimizin katkısıyla şekillenen ortak değerler ve anlaşmalar çıkıyor. Ben bu süreci, özlediğimiz hayatı birlikte tasarlamanın bir yolu olarak görüyorum."
+    },
+    {
+      "type": "h2",
+      "text": "Ortak ihtiyaçlardan ortak anlaşmalara"
+    },
+    {
+      "type": "p",
+      "text": "Hayat bizi birbirimizi yeterince duyamadığımız, konuştuğumuz hâlde dinleyemediğimiz ortamlara götürebiliyor. Oysa birlikte bir hayat kurmaya niyet ettiğimizde, birbirimizin ihtiyaçlarına yer açmak çok şeyi değiştirebilir. Bu çalışma benim için Şiddetsiz İletişim'in topluluklarda hayata geçen en sevdiğim modellerinden biri. Çünkü bir topluluğun anlaşması, birlikte nasıl davranacağımızın yanı sıra nasıl bir arada var olmak istediğimizi de anlatıyor."
+    },
+    {
+      "type": "p",
+      "text": "Üstelik bunu yapmak için büyük bir organizasyona veya özel bir mekâna ihtiyacımız yok. İhtiyaç kartları, biraz zaman, merak ve birbirimizi dinlemeye gönüllü bir topluluk yeterli olabilir. Belki yeni kurduğunuz bir ekipte, birlikte çalışmaya başladığınız bir projede, katılacağınız bir inziva kampında ya da evinizi paylaşmaya başladığınız ev arkadaşınızla deneyebilirsiniz."
+    },
+    {
+      "type": "p",
+      "text": "Benim dileğim, daha fazla topluluğun kendi anlaşmalarını kendi ihtiyaçlarından yola çıkarak oluşturması. Çünkü birlikte yaşamak, birbirimizin nasıl bir hayat istediğini merak edip o hayatı topluluk olarak kurmaya gönüllü olmak demek."
+    }
+  ],
+  "categories": [
+    "Şiddetsiz İletişim",
+    "Topluluk"
+  ],
+  "resources": {
+    "download": {
+      "type": "download",
+      "src": "/blog/temel-ihtiyaclar-listesi.pdf",
+      "text": "Temel İhtiyaçlar Listesi’ni indir (PDF)"
+    },
+    "citation": "Marshall B. Rosenberg – Şiddetsiz İletişim: Bir Yaşam Dili."
+  }
+}, {
   "id": "bir-topluluk-nasil-olusur-muzikist",
   "title": "Bir Topluluk Nasıl Oluşur? Müzikist’ten Birlikte Üretme Hikâyesi",
   "category": "Topluluk",
@@ -601,6 +697,17 @@ function BlogArticleRoute() {
   return <BlogArticle post={BLOG_POSTS.find(post => post.id === slug)} />;
 }
 
+function BlogPostTags({ post, compact = false }) {
+  return (
+    <div className={`flex flex-wrap items-center gap-x-3 gap-y-2 ${compact ? "mb-5 text-xs" : "mt-8 text-sm"}`}>
+      {(post.categories ?? [post.category]).map(category => (
+        <span key={category} className="rounded-full bg-[#d4e8e1] px-3 py-1 font-medium text-[#1a2744]">{category}</span>
+      ))}
+      <span className="whitespace-nowrap text-stone-500">{post.date}</span>
+    </div>
+  );
+}
+
 function BlogArticle({ post }) {
   useEffect(() => {
     if (!post) return;
@@ -616,7 +723,7 @@ function BlogArticle({ post }) {
       <BlogNavbar />
       <main className="mx-auto max-w-3xl px-6 md:px-10 py-14 md:py-20">
         <Link to="/blog" className="text-sm text-stone-500 hover:text-[#1a2744]">← Tüm yazılar</Link>
-        <div className="mt-8 flex items-center gap-3 text-sm text-stone-500"><span className="rounded-full bg-[#d4e8e1] px-3 py-1 text-[#1a2744]">{post.category}</span><span>{post.date}</span></div>
+        <BlogPostTags post={post} />
         <h1 className="mt-6 text-3xl md:text-5xl font-semibold leading-tight text-[#1a2744]">{post.title}</h1>
         {post.subtitle && <p className="mt-5 text-lg leading-8 text-stone-600">{post.subtitle}</p>}
         <p className="mt-5 text-sm text-stone-500">{post.author}</p>
@@ -627,8 +734,19 @@ function BlogArticle({ post }) {
             : section.type === "h3" ? <h3 key={i} className="text-lg font-semibold text-[#1a2744]">{section.text}</h3>
             : section.type === "quote" ? <blockquote key={i} className="border-l-4 border-[#d4e8e1] pl-5 font-medium italic text-[#1a2744]">{section.text}</blockquote>
             : section.type === "strong" ? <p key={i} className="font-semibold text-[#1a2744]">{section.text}</p>
+            : section.type === "image" ? <img key={i} src={section.src} alt={section.alt} width={1200} height={630} loading="lazy" decoding="async" className="h-auto w-full rounded-2xl" />
             : <p key={i}>{formatBlogText(section.text)}</p>)}
         </div>
+        {post.resources && (
+          <section aria-labelledby="blog-resources-heading" className="mt-12 rounded-2xl border border-[#c6dbd3] bg-[#edf6f1] p-5 sm:p-7">
+            <h2 id="blog-resources-heading" className="text-2xl font-semibold text-[#1a2744]">Kaynaklar</h2>
+            <a href={post.resources.download.src} download className="mt-4 flex w-fit max-w-full items-center gap-2 rounded-xl bg-[#1a2744] px-4 py-3 text-sm font-semibold text-white hover:bg-[#24375a] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1a2744]">
+              <Download size={18} className="shrink-0" aria-hidden="true" />
+              {post.resources.download.text}
+            </a>
+            <p className="mt-5 border-t border-[#c6dbd3] pt-4 text-sm leading-6 text-stone-700">{post.resources.citation}</p>
+          </section>
+        )}
       </main>
     </div>
   );
@@ -645,7 +763,7 @@ function BlogPage() {
             <Link to={`/blog/${post.id}`} key={post.id} className="group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm hover:shadow-md transition-shadow duration-200">
               {post.image && <img src={post.image} alt="" className="w-full aspect-[1200/630] object-cover" onError={e => { e.currentTarget.style.display = "none"; }} />}
               <div className="flex flex-1 flex-col p-7">
-                <div className="flex items-center gap-3 mb-5"><span className="rounded-full bg-[#d4e8e1] px-3 py-1 text-xs font-medium text-[#1a2744]">{post.category}</span><span className="text-xs text-stone-400">{post.date}</span></div>
+                <BlogPostTags post={post} compact />
                 <h2 className="text-lg font-semibold text-stone-900 leading-snug mb-3 group-hover:text-[#1a2744]">{post.title}</h2>
                 <p className="text-sm leading-7 text-stone-500 flex-1">{post.excerpt}</p>
                 <span className="mt-6 flex items-center gap-1.5 text-sm font-medium text-[#1a2744]">Devamını oku <ChevronRight size={15} /></span>
